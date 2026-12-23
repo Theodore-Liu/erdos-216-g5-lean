@@ -1,0 +1,25 @@
+name = "Erdos216G5Lean"
+version = "0.1.0"
+defaultTargets = ["Erdos216G5Lean", "Challenge", "Solution"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+# Layers342o (a finite check over nine-point sign vectors) peaks at about 33 GB of memory and
+# takes about 15 minutes. Single-threaded synchronous elaboration keeps the build predictable on
+# a machine of that size; the settings only change compile time and memory, not what is proved.
+[[lean_lib]]
+name = "Erdos216G5Lean"
+moreLeanArgs = ["--threads=1"]
+[lean_lib.leanOptions]
+Elab.async = false
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]

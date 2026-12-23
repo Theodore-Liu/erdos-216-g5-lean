@@ -1,0 +1,30 @@
+{
+  "upstream": "https://github.com/google-deepmind/formal-conjectures",
+  "commit": "f7c94ead8e854bbbda427bf4d1238d3a6074a66a",
+  "lib": "Erdos216G5Lean",
+  "defs_module": "Erdos216G5Lean.Defs",
+  "upstream_module": "FormalConjectures.ErdosProblems.«216»",
+  "drop_imports": ["Erdos216G5Lean.FCApi"],
+  "modules": [
+    "Basic",
+    "Conv5Base",
+    "SignVectors8",
+    "SignVectors9",
+    "Oracle5",
+    "HullCases",
+    "Layers332",
+    "Layers332R",
+    "Layers342o",
+    "Layers342oR",
+    "Layers431",
+    "Conv5OfTen",
+    "Harborth"
+  ],
+  "append": [
+    "example : type_of% @Erdos216.erdos_216.variants.g5 := @Erdos216.G5C.erdos_216_variants_g5_proof",
+    "#print axioms Erdos216.G5C.erdos_216_variants_g5_proof"
+  ],
+  "axioms_of": [
+    "Erdos216.G5C.erdos_216_variants_g5_proof"
+  ]
+}
